@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e3f4fc;
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  /* margin: 0 auto; */
+  width: 100vw;
+  height: 100vh;
+  padding: 50px;
+}
+.calc {
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 800px;
+  /* padding: 50px; */
+  /* border: 2px solid rgb(106, 152, 221); */
+  margin: 0 auto;
+}
+
+.head {
+  display: flex;
+  font-size: 7px;
+  font-weight: 300px;
+  padding: 0 0.5rem 0.5rem;
+  /* gap: 20px; */
+}
+.clear-btn {
+  border: none;
+}
+/* .first-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+} */
+.input {
+  padding: 12px;
+  width: 100%;
+}
+.fields {
+  padding: 10px 20px;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* padding: 0.2rem 0.5rem; */
+}
+.form {
+  width: 50%;
+  background-color: #fbfbfb;
+  border-radius: 2px 8px 0px 8px;
+  padding: 0.5rem 5px;
+  /* margin: 20px 20px; */
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+}
+/* .calc .head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+} */
+.mortgage-terms {
+  gap: 15px;
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+}
+.mortgage-type {
+  padding: 10px 10px 10px 10px;
+  /* display: flex; */
+  /* justify-content: space-between; */
+}
+.repayment-btn {
+  border: 2px solid #807e85;
+  background-color: #f6f7d4;
+  /* padding: 10px; */
+
+  /* gap: 10px; */
+}
+.interest-btn {
+  border: 2px solid #807e85;
+  /* padding: 10px; */
+  /* gap: 10px; */
+}
+.calculate-btn {
+  border: none;
+  background: #d3d82e;
+  padding: 5px 10px 5px 10px;
+  border-radius: 13px;
+}
+.results {
+  width: 50%;
+  background-color: #12303f;
+  color: white;
+  border-radius: 0px 20px 20px 50px;
+  padding: 3.2rem 3rem;
+}
+
+.result-box {
+  background-color: #303443;
+  border-radius: 5px;
+  /* padding: 10px; */
+  border-top: 2px solid#d3d82e;
+}
+.result-recent {
+  padding: 10px 5px;
+}
+.your-repayment {
+  color: #d3d82e;
+  padding-bottom: 20px;
+  padding-top: 10px;
+}
